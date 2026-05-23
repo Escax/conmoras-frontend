@@ -12,8 +12,10 @@ export default function Navbar() {
 
   return (
     <nav className="navbar">
-      <div className="navbar-brand">🍓 ConMoras SAS</div>
-      <div className="navbar-links">
+  <div className="navbar-brand">
+  <img src="/mora.png" alt="ConMoras" style={{ height: '36px', marginRight: '0.5rem', verticalAlign: 'middle' }} />
+  ConMoras SAS</div>      
+  <div className="navbar-links">
         <Link to="/dashboard">Inicio</Link>
         <Link to="/inventario">Inventario</Link>
         <Link to="/pedidos">Pedidos</Link>

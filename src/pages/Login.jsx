@@ -30,7 +30,8 @@ export default function Login() {
     <div className="login-container">
       <div className="login-card">
         <div className="login-header">
-          <h1>🍓 ConMoras SAS</h1>
+          <img src="/mora.png" alt="ConMoras" style={{ height: '60px', marginBottom: '0.5rem' }} />
+          <h1>ConMoras SAS</h1>
           <p>Sistema de gestión de inventario</p>
         </div>
 
